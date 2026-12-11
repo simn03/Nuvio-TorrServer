@@ -24,7 +24,7 @@ RUN set -eu; \
       go build -trimpath -ldflags="${ldflags}" -o /out/addon ./cmd/addon
 
 # ---- runtime: addon + sibling TorrServer, supervised ----
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache supervisor curl ca-certificates tzdata
 
 # TorrServer release. NOTE: YouROK/TorrServer tags releases as "MatriX.NNN[.N]"
